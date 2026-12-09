@@ -205,3 +205,7 @@ Local default `CAL_USER` and `.env.example` now use bethnalgreenbc. To keep the 
 Cloudflare account now has static-assets Worker **bethnal-green-boxing-gym**, with custom domain **bethnalgreenboxingclub.com** and workers.dev address **bethnal-green-boxing-gym.bethnalgreenbc.workers.dev**, linked to repository main. Added the same non-secret **build** variable VITE_CAL_LINK=bethnalgreenbc; runtime variables are unavailable for this static-assets Worker. Cloudflare deployment verification follows below.
 
 Cloudflare rebuild **9bc991f0-838f-48d2-8a0f-7d2e8a4e205f** completed Ready (1m22s), with new ready Wrangler version **581aa664**. Opened the custom-domain homepage in a fresh navigation and verified the header, group and private booking links all use **cal.com/bethnalgreenbc**. GitHub Pages links were separately verified in the browser. Both published sites retain the earlier release layout; the local audit and direct-contact additions remain unpublished. Proof of private organiser setting: `../outputs/site-audit-2026-10-26/ben-confirmation-email.png`.
+
+## JB handover — 9 December 2026
+
+Added [docs/JB_AI_HANDOVER.md](docs/JB_AI_HANDOVER.md): which accounts run the site (GitHub repo under `phoenix238`, Cloudflare Worker and Cal.com under the club account, no Vercel project), setup steps to give JB access through `bethnalgreenbc@gmail.com`, and a ready-to-paste prompt for JB's AI assistant. No account or access changes were made; the owner and JB still need to add JB's GitHub account as a collaborator.
